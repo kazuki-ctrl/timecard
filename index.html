@@ -279,7 +279,7 @@
 })();
 </script>
 <script>
-var BOOT = { campusId: (function(){var v=(new URLSearchParams(location.search).get("campus")||'').trim();return /^[A-Za-z0-9_-]{1,40}$/.test(v)?v:'';})(), token: (function(){var v=(new URLSearchParams(location.search).get("token")||'').trim();return /^[A-Za-z0-9_.-]{1,80}$/.test(v)?v:'';})() };
+var BOOT = { campusId: (function(){var v=(new URLSearchParams(location.search).get("campus")||'').trim();return /^[A-Za-z0-9_々぀-ヿ一-鿿-]{1,40}$/.test(v)?v:'';})(), token: (function(){var v=(new URLSearchParams(location.search).get("token")||'').trim();return /^[A-Za-z0-9_.-]{1,80}$/.test(v)?v:'';})() };
 
 (function () {
   'use strict';
